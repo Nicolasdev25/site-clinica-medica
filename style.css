@@ -1,0 +1,88 @@
+/* reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Estilo do menu principal */
+header {
+  background-color: #f8f9f9;
+  padding: 20px 5%; /* Espaço em cima/baixo e nas laterais */
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0, 0.05); /* Sombra bem sutil */
+  position: sticky; /* Faz o menu acompanhar a rolagem */
+  top: 0;
+  z-index: 1000;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+logo {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: #2c2e50;
+  letter-spacing: 2px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #34495e;
+  font-family: "Lato", sans-serif;
+  font-size: 0.9rem;
+  font-weight: 400;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #c5a059;
+}
+
+/* estilo da home principal */
+.home {
+  background: linear-gradient(135deg, #2c3e50 0%, #4ca1af 100%);
+  height: 70vh;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #ffffff;
+  padding: 20px;
+}
+.home h1 {
+  color: #ffffff;
+}
+
+body {
+  background: #f8f9f9;
+  color: #34495e;
+}
+.bt-agendar {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 15px 35px; /* Espaço interno: em cima/baixo e lados */
+  background-color: #c5a059;
+  color: white; /* Cor do texto */
+  text-decoration: none; /* Remove o sublinhado */
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700; /* Deixa a letra mais "gordinha" */
+  font-size: 0.9rem; /* Tamanho equilibrado */
+  letter-spacing: 2px; /* Espaçamento entre letras */
+  border-radius: 5px; /* Bordas levemente arredondadas */
+  transition: all 0.3s ease; /* Faz o efeito de passar o mouse ser suave */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); /* Sombra suave para dar profundidade */
+}
+.bt-agendar:hover {
+  background-color: #a68545; /* Escurece o dourado de leve */
+  transform: translateY(-3px); /* O botão sobe 3 pixels (efeito flutuante) */
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3); /* Aumenta a sombra ao subir */
+}
